@@ -1299,7 +1299,7 @@
 - [jcarlosroldan/oink](https://github.com/jcarlosroldan/oink) - 🐽 oink.php is a single-file PHP library to easily build APIs
 - [SamJUK/m2-module-cache-debounce](https://github.com/SamJUK/m2-module-cache-debounce) - Simple Magento 2 extension to debounce FPC flushes to a schedule
 - [maddlen/zermatt](https://github.com/maddlen/zermatt) - A modular Javascript stack designed for Magento. Powered by AlpineJS and ViteJS.
-- [shlinkio/shlink](https://github.com/shlinkio/shlink) - The definitive self-hosted URL shortener
+- [getshlink/shlink](https://github.com/getshlink/shlink) - The definitive self-hosted URL shortener
 - [redchamps/zero-price-text](https://github.com/redchamps/zero-price-text) - Free Magento 2 Extension to replace Zero price with custom text on product view and list pages
 - [integer-net/magento2-sansec-watch](https://github.com/integer-net/magento2-sansec-watch) - Sansec Watch integration for Magento 2
 - [opengento/magento2-makegento-cli](https://github.com/opengento/magento2-makegento-cli) - Make but for Magento
