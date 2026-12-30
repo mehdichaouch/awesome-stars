@@ -3642,7 +3642,6 @@
 - [andrewroberts/BBLog](https://github.com/andrewroberts/BBLog) - Google Apps Script logging library
 - [nabaztag2018/pynab](https://github.com/nabaztag2018/pynab) - Nabaztag en Python pour RaspberryPi
 - [nabaztag2018/hardware](https://github.com/nabaztag2018/hardware) - Les fichiers du kit
-- [TargetProcess/tauCharts](https://github.com/TargetProcess/tauCharts) - D3 based data-focused charting library. Designed with passion. Flexible.
 - [yanirs/established-remote](https://github.com/yanirs/established-remote) - A list of established remote companies
 - [teohm/dotfiles](https://github.com/teohm/dotfiles) - my home's dotfiles
 - [leo-lobster/php-timetrack](https://github.com/leo-lobster/php-timetrack) - Simple PHP Helper to Analyze Execution Time of your PHP Scripts
